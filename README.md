@@ -31,5 +31,6 @@ Also **guest lecturer at ISEP**.
 - **Backend:** FastAPI · Django · REST APIs · Unittest
 - **Cloud & DevOps:** Docker · Kubernetes · GitOps (Flux / Argo CD) · Azure (Blob, DevOps, Entra ID) · CI/CD (GitHub Actions, Azure Pipelines) · Grafana · Git · Linux
 - **Also fluent in:** C · ROS · FFmpeg · MAVLink · Gazebo · electronics/microcontrollers · communication protocols
+- **Personal platform:** Airflow · lakeFS · SeaweedFS · Terraform · Tailscale · React · TypeScript · Modbus · OPC UA · TimescaleDB
 
 **Languages:** Portuguese (native) · English (advanced) · French (native)
