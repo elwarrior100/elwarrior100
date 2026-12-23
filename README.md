@@ -1,26 +1,35 @@
 # Hi, I'm Stéphane Monteiro 👋
 
-I build **end-to-end industrial data platforms** — from the Modbus sensor to the
-management KPI — running at **zero cost** and delivered by **GitOps**.
+Senior Data Engineer at **Ocean Infinity** (AI & Data department), working across
+**data, backend and AI/ML** — and, out of curiosity, a bit of everything else:
+embedded C, ROS, electronics, DevOps. I take systems from architecture to production.
 
-- 🔧 **Industrial data end-to-end** — a simulated factory (pump, motor, chiller) speaks
-  Modbus RTU over RS-232 → OPC UA → versioned data lake (lakeFS) with bronze/silver/gold
-  layers, quality gates enforced by lakeFS hooks, business KPIs and ML models that predict
-  failures hours ahead. Write-Audit-Publish: nothing reaches gold without a gate, and every
-  release ships with a tag + manifest and sub-second rollback.
-- 🚀 **GitOps for real** — Argo CD delivers everything to two k3s clusters: local (a Mac) and
-  production (an Oracle Cloud Always Free VM). Promotion local → production is a fast-forward
-  of protected branches, gated on green CI.
-- 💸 **Zero cost** — everything fits in the Always Free tier (2 OCPU / 12 GB); a cost guard
-  stops the VM at €1/month. Nightly backups to Object Storage and a from-scratch rebuild
-  drilled in 1 h 37 min.
+Also **guest lecturer at ISEP**.
 
-## Flagships
+## Career highlights
 
-- [modbus_data_plataform](https://github.com/elwarrior100/modbus_data_plataform) — the industrial pipeline and the ML
-- [platform](https://github.com/elwarrior100/platform) — the zero-cost GitOps platform
-- [industrial-ui](https://github.com/elwarrior100/industrial-ui) — the platform's own UI (FastAPI + React)
+- **Ocean Infinity** — co-architecting the data platform behind autonomous underwater
+  vehicle operations, covering the full AI/ML lifecycle. Core contributor to systems
+  that cut geophysical processing time by 50% (€250K annual savings), a company-wide
+  data catalogue that took finding past-project data from weeks to minutes, and CPT
+  report automation made 12× faster. Technical lead of MAGiQC; speaker at Seabed
+  Mapping and Inspection 2026; mentoring the team's junior engineers.
+- **Strypes · ASML** — embedded software for ASML's cutting-edge EXE:5000 lithography
+  machine: calibration and diagnostic tooling, plus an AI-powered diagnostics initiative.
+- **PORTIC (research)** — medical IoT gateway bringing remote patient monitoring to
+  real deployments; ML device authentication via RF fingerprinting (TensorFlow, 98%
+  accuracy) — my master's thesis, published open access.
+- **CISTER (research)** — secure drone-to-tower handover (MAVLink, ROS/Gazebo) for
+  the ADACORSA project.
+- **ISEP** — guest lecturer (Computer Systems, Electromagnetism); Master's in Electrical
+  and Computer Engineering, 17/20, **Best Student Award 2023**.
 
 ## Stack
 
-Modbus · OPC UA · Python · Airflow · lakeFS · SeaweedFS · Kubernetes (k3s) · Argo CD · Terraform · PostgreSQL/TimescaleDB · Grafana · FastAPI · React · time-series ML
+- **Data & AI:** Python · SQL · Spark · Kafka · ETL · TensorFlow · Machine Learning · RAG · Streamlit · Octave/MATLAB
+- **Databases:** PostgreSQL · SQLite · DuckDB · MongoDB · Redis
+- **Backend:** FastAPI · Django · REST APIs
+- **Cloud & DevOps:** Docker · Kubernetes · GitOps (Flux / Argo CD) · Azure (Blob, DevOps, Entra ID) · CI/CD (GitHub Actions, Azure Pipelines) · Grafana · Git
+- **Also fluent in:** C · ROS · electronics/microcontrollers · communication protocols
+
+**Languages:** Portuguese (native) · English (advanced) · French (native)
