@@ -1,4 +1,4 @@
-# Hi, I'm elwarrior100 👋
+# Hi, I'm Stéphane Monteiro 👋
 
 I build **end-to-end industrial data platforms** — from the Modbus sensor to the
 management KPI — running at **zero cost** and delivered by **GitOps**.
