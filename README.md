@@ -28,8 +28,8 @@ Also **guest lecturer at ISEP**.
 
 - **Data & AI:** Python · SQL · Spark · Kafka · ETL · TensorFlow · Machine Learning · RAG · Streamlit · Octave/MATLAB
 - **Databases:** PostgreSQL · SQLite · DuckDB · MongoDB · Redis
-- **Backend:** FastAPI · Django · REST APIs
-- **Cloud & DevOps:** Docker · Kubernetes · GitOps (Flux / Argo CD) · Azure (Blob, DevOps, Entra ID) · CI/CD (GitHub Actions, Azure Pipelines) · Grafana · Git
-- **Also fluent in:** C · ROS · electronics/microcontrollers · communication protocols
+- **Backend:** FastAPI · Django · REST APIs · Unittest
+- **Cloud & DevOps:** Docker · Kubernetes · GitOps (Flux / Argo CD) · Azure (Blob, DevOps, Entra ID) · CI/CD (GitHub Actions, Azure Pipelines) · Grafana · Git · Linux
+- **Also fluent in:** C · ROS · FFmpeg · MAVLink · Gazebo · electronics/microcontrollers · communication protocols
 
 **Languages:** Portuguese (native) · English (advanced) · French (native)
