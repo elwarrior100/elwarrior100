@@ -12,8 +12,9 @@ Also **guest lecturer at ISEP**.
   vehicle operations, covering the full AI/ML lifecycle. Core contributor to systems
   that cut geophysical processing time by 50% (€250K annual savings), a company-wide
   data catalogue that took finding past-project data from weeks to minutes, and CPT
-  report automation made 12× faster. Technical lead of MAGiQC; speaker at Seabed
-  Mapping and Inspection 2026; mentoring the team's junior engineers.
+  report automation made 12× faster. Technical lead of a magnetometer data
+  platform; speaker at Seabed Mapping and Inspection 2026; mentoring the team's
+  junior engineers.
 - **Strypes · ASML** — embedded software for ASML's cutting-edge EXE:5000 lithography
   machine: calibration and diagnostic tooling, plus an AI-powered diagnostics initiative.
 - **PORTIC (research)** — medical IoT gateway bringing remote patient monitoring to
@@ -21,8 +22,9 @@ Also **guest lecturer at ISEP**.
   accuracy) — my master's thesis, published open access.
 - **CISTER (research)** — secure drone-to-tower handover (MAVLink, ROS/Gazebo) for
   the ADACORSA project.
-- **ISEP** — guest lecturer (Computer Systems, Electromagnetism, PESTA orientation); Master's in Electrical
-  and Computer Engineering, 17/20, **Best Student Award 2023**.
+- **ISEP** — guest lecturer (Computer Systems, Electromagnetism, PESTA orientation),
+  supervising final-year PESTA capstone projects; Master's in Electrical and Computer
+  Engineering, 17/20, **Best Student Award 2023**.
 
 ## Stack
 
