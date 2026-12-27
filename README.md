@@ -22,9 +22,9 @@ Also **guest lecturer at ISEP**.
   accuracy) — my master's thesis, published open access.
 - **CISTER (research)** — secure drone-to-tower handover (MAVLink, ROS/Gazebo) for
   the ADACORSA project.
-- **ISEP** — guest lecturer (Computer Systems, Electromagnetism, PESTA orientation),
-  supervising final-year PESTA capstone projects; Master's in Electrical and Computer
-  Engineering, 17/20, **Best Student Award 2023**.
+- **ISEP** — guest lecturer (Computer Systems, Electromagnetism) and supervisor of
+  final-year PESTA capstone projects; Master's in Electrical and Computer Engineering,
+  17/20, **Best Student Award 2023**.
 
 ## Stack
 
